@@ -3,12 +3,13 @@ import time
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 
-# 1. Запуск браузера Chrome
-driver = webdriver.Chrome()
+
 
 
 def test_default():
     try:
+        # 1. Запуск браузера Chrome
+        driver = webdriver.Chrome()
         # 2. Открытие страницы
         driver.get("https://qa-guru.github.io/one-page-form/text-box.html")
         driver.maximize_window()
@@ -46,6 +47,8 @@ def test_default():
 
 def test_with_current_and_permanent_addresses():
     try:
+        # 1. Запуск браузера Chrome
+        driver = webdriver.Chrome()
         # 2. Открытие страницы
         driver.get("https://qa-guru.github.io/one-page-form/text-box.html")
         driver.maximize_window()
@@ -92,6 +95,8 @@ def test_with_current_and_permanent_addresses():
 
 def test_email_without_at():
     try:
+        # 1. Запуск браузера Chrome
+        driver = webdriver.Chrome()
         # 2. Открытие страницы
         driver.get("https://qa-guru.github.io/one-page-form/text-box.html")
         driver.maximize_window()
@@ -129,6 +134,8 @@ def test_email_without_at():
 
 def test_email_with_cyrillic():
     try:
+        # 1. Запуск браузера Chrome
+        driver = webdriver.Chrome()
         # 2. Открытие страницы
         driver.get("https://qa-guru.github.io/one-page-form/text-box.html")
         driver.maximize_window()
@@ -166,6 +173,8 @@ def test_email_with_cyrillic():
 
 def test_empty_name():
     try:
+        # 1. Запуск браузера Chrome
+        driver = webdriver.Chrome()
         # 2. Открытие страницы
         driver.get("https://qa-guru.github.io/one-page-form/text-box.html")
         driver.maximize_window()
@@ -203,6 +212,8 @@ def test_empty_name():
 
 def test_too_long_name():
     try:
+        # 1. Запуск браузера Chrome
+        driver = webdriver.Chrome()
         # 2. Открытие страницы
         driver.get("https://qa-guru.github.io/one-page-form/text-box.html")
         driver.maximize_window()
@@ -240,6 +251,8 @@ def test_too_long_name():
 
 def test_name_with_special_symbols():
     try:
+        # 1. Запуск браузера Chrome
+        driver = webdriver.Chrome()
         # 2. Открытие страницы
         driver.get("https://qa-guru.github.io/one-page-form/text-box.html")
         driver.maximize_window()
@@ -275,6 +288,8 @@ def test_name_with_special_symbols():
 
 def test_name_with_sql_injection():
     try:
+        # 1. Запуск браузера Chrome
+        driver = webdriver.Chrome()
         # 2. Открытие страницы
         driver.get("https://qa-guru.github.io/one-page-form/text-box.html")
         driver.maximize_window()
@@ -310,6 +325,8 @@ def test_name_with_sql_injection():
 
 def test_name_with_json_injection():
     try:
+        # 1. Запуск браузера Chrome
+        driver = webdriver.Chrome()
         # 2. Открытие страницы
         driver.get("https://qa-guru.github.io/one-page-form/text-box.html")
         driver.maximize_window()
